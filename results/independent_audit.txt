@@ -1,0 +1,16 @@
+Independent scientific review of NCHL-ELM
+
+Core audit (audit/independent_core_audit.py):
+PASS: Eq.(2) independent quadratic, Hessian, finite-difference gradient, analytic optimum, matrix RHS, multi-output and diagnostics
+PASS: D=1 diversity vanishes, delta=0 ridge identity, zero target solution
+PASS: feasible sigmoid counterexamples, singular and unbounded systems rejected
+PASS: random U[0,1] sigmoid/no bias, training-only scaling, constant feature/target, beta, mean-output prediction, target inverse transform, one-hot/argmax string labels
+
+Results audit (audit/independent_results_audit.py):
+PASS: classification: 30 fits, 534 held-out predictions, spectra, all metrics, test coverage, summary, independently reselected 30 nested grids
+PASS: regression: 30 fits, 534 held-out predictions, spectra, all metrics, test coverage, summary, independently reselected 30 nested grids
+PASS: CSV is exactly UCI Wine from sklearn; same stratified input rows; no hidden alcohol regression predictor; train-only feature/target transforms; outer test not used for nested selection
+
+VERDICT: PASS. The implementation and saved results are consistent with the proposed NCHL-ELM method (Sections 2.1–2.6, Figures 1–2 and Equation 2). The joint objective, analytic solution, regression and multiclass prediction were verified independently. The complete reported experimental grid was reselected independently in all 60 outer searches. The README, data attribution and scope were checked.
+
+Qualifications: The strict positive-definiteness certificate rejects singular, indefinite or numerically uncertifiable systems; the paper does not establish joint positive definiteness or invertibility from positive gamma and delta alone. The code adopts a documented uniform [0,1) initialization without a bias, training-only scaling, reproducible stratification and explicit random seeds. Wine classification corresponds to the dataset listed in the paper; alcohol regression uses the same rows and is a new example. Standard RMSE is used for model selection and the incorrectly scaled printed Equation (4) is recorded separately. These checks do not establish replication of the multi-dataset comparisons or statistical claims in the manuscript.

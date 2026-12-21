@@ -1,0 +1,23 @@
+test_classification_argmax (__main__.ModelTests.test_classification_argmax) ... ok
+test_constant_target_and_feature (__main__.ModelTests.test_constant_target_and_feature) ... ok
+test_dataset_and_feature_targets (__main__.ModelTests.test_dataset_and_feature_targets) ... ok
+test_regression_train_only_scaling (__main__.ModelTests.test_regression_train_only_scaling) ... ok
+test_reproducibility_and_prefix (__main__.ModelTests.test_reproducibility_and_prefix) ... ok
+test_splits_and_metric (__main__.ModelTests.test_splits_and_metric) ... ok
+test_unfitted_prediction (__main__.ModelTests.test_unfitted_prediction) ... ok
+test_explicit_matrix (__main__.SystemTests.test_explicit_matrix) ... ok
+test_indefinite_and_singular (__main__.SystemTests.test_indefinite_and_singular) ... ok
+test_invalid_inputs (__main__.SystemTests.test_invalid_inputs) ... ok
+test_multitarget_is_independent (__main__.SystemTests.test_multitarget_is_independent) ... ok
+test_objective_gradient_and_hessian (__main__.SystemTests.test_objective_gradient_and_hessian) ... ok
+test_single_node (__main__.SystemTests.test_single_node) ... ok
+test_zero_diversity_limit (__main__.SystemTests.test_zero_diversity_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.025s
+
+OK
+PASS: 60 fitted models and 1068 predictions.
+PASS: outer partition coverage, spectra, residuals, metrics and summary.
+PASS: all 60 nested grid selections, including rejection counts.
+PASS: Full rerun: folds.csv and predictions.csv byte-identical; summary identical except elapsed seconds.

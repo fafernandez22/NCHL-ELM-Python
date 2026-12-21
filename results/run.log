@@ -1,0 +1,109 @@
+classification fold=00 repeat=0 D=40 gamma=1 delta=1e-07 metric=0.944444 rejected=25/75
+classification fold=00 repeat=1 D=30 gamma=1 delta=0.01 metric=0.888889 rejected=25/75
+classification fold=00 repeat=2 D=20 gamma=100000 delta=1e-07 metric=0.833333 rejected=25/75
+classification fold=01 repeat=0 D=50 gamma=1 delta=0.01 metric=0.944444 rejected=25/75
+classification fold=01 repeat=1 D=30 gamma=1 delta=0.01 metric=0.944444 rejected=25/75
+classification fold=01 repeat=2 D=50 gamma=1 delta=1e-07 metric=0.944444 rejected=25/75
+classification fold=02 repeat=0 D=30 gamma=1 delta=1e-07 metric=1.000000 rejected=25/75
+classification fold=02 repeat=1 D=30 gamma=1 delta=1e-07 metric=1.000000 rejected=25/75
+classification fold=02 repeat=2 D=50 gamma=1 delta=0.01 metric=1.000000 rejected=25/75
+classification fold=03 repeat=0 D=40 gamma=1 delta=0.01 metric=0.944444 rejected=25/75
+classification fold=03 repeat=1 D=40 gamma=1 delta=1e-07 metric=1.000000 rejected=25/75
+classification fold=03 repeat=2 D=30 gamma=100000 delta=1e-07 metric=1.000000 rejected=25/75
+classification fold=04 repeat=0 D=40 gamma=1 delta=0.01 metric=0.944444 rejected=25/75
+classification fold=04 repeat=1 D=40 gamma=100000 delta=1e-07 metric=0.944444 rejected=25/75
+classification fold=04 repeat=2 D=30 gamma=100000 delta=1e-07 metric=0.833333 rejected=25/75
+classification fold=05 repeat=0 D=40 gamma=1 delta=1e-07 metric=1.000000 rejected=25/75
+classification fold=05 repeat=1 D=50 gamma=1 delta=0.01 metric=0.944444 rejected=25/75
+classification fold=05 repeat=2 D=40 gamma=1 delta=1e-07 metric=1.000000 rejected=25/75
+classification fold=06 repeat=0 D=30 gamma=1 delta=1e-07 metric=0.888889 rejected=25/75
+classification fold=06 repeat=1 D=30 gamma=100000 delta=1e-07 metric=0.888889 rejected=25/75
+classification fold=06 repeat=2 D=40 gamma=1 delta=1e-07 metric=0.888889 rejected=25/75
+classification fold=07 repeat=0 D=50 gamma=1 delta=0.01 metric=0.944444 rejected=25/75
+classification fold=07 repeat=1 D=30 gamma=1 delta=1e-07 metric=0.944444 rejected=25/75
+classification fold=07 repeat=2 D=50 gamma=1 delta=0.01 metric=0.944444 rejected=25/75
+classification fold=08 repeat=0 D=50 gamma=1 delta=1e-07 metric=0.941176 rejected=25/75
+classification fold=08 repeat=1 D=40 gamma=1 delta=0.01 metric=0.941176 rejected=25/75
+classification fold=08 repeat=2 D=40 gamma=1 delta=0.01 metric=0.941176 rejected=25/75
+classification fold=09 repeat=0 D=40 gamma=1 delta=0.01 metric=0.882353 rejected=25/75
+classification fold=09 repeat=1 D=40 gamma=1 delta=0.01 metric=0.823529 rejected=25/75
+classification fold=09 repeat=2 D=40 gamma=1 delta=1e-07 metric=0.941176 rejected=25/75
+regression     fold=00 repeat=0 D=50 gamma=1 delta=0.01 metric=0.168229 rejected=25/75
+regression     fold=00 repeat=1 D=50 gamma=1 delta=0.01 metric=0.164764 rejected=25/75
+regression     fold=00 repeat=2 D=50 gamma=1 delta=0.01 metric=0.173163 rejected=25/75
+regression     fold=01 repeat=0 D=50 gamma=1 delta=0.01 metric=0.177482 rejected=25/75
+regression     fold=01 repeat=1 D=50 gamma=1 delta=0.01 metric=0.157900 rejected=25/75
+regression     fold=01 repeat=2 D=50 gamma=1 delta=0.01 metric=0.170754 rejected=25/75
+regression     fold=02 repeat=0 D=40 gamma=1 delta=0.01 metric=0.164118 rejected=25/75
+regression     fold=02 repeat=1 D=50 gamma=1 delta=0.01 metric=0.171006 rejected=25/75
+regression     fold=02 repeat=2 D=50 gamma=1 delta=0.01 metric=0.164372 rejected=25/75
+regression     fold=03 repeat=0 D=50 gamma=1 delta=0.01 metric=0.134686 rejected=25/75
+regression     fold=03 repeat=1 D=50 gamma=1 delta=0.01 metric=0.130504 rejected=25/75
+regression     fold=03 repeat=2 D=50 gamma=1 delta=0.01 metric=0.135498 rejected=25/75
+regression     fold=04 repeat=0 D=50 gamma=1 delta=0.01 metric=0.165233 rejected=25/75
+regression     fold=04 repeat=1 D=50 gamma=1 delta=0.01 metric=0.163463 rejected=25/75
+regression     fold=04 repeat=2 D=50 gamma=1 delta=0.01 metric=0.158503 rejected=25/75
+regression     fold=05 repeat=0 D=50 gamma=1 delta=0.01 metric=0.185577 rejected=25/75
+regression     fold=05 repeat=1 D=40 gamma=1 delta=0.01 metric=0.195883 rejected=25/75
+regression     fold=05 repeat=2 D=50 gamma=1 delta=0.01 metric=0.190616 rejected=25/75
+regression     fold=06 repeat=0 D=40 gamma=1 delta=0.01 metric=0.183638 rejected=25/75
+regression     fold=06 repeat=1 D=40 gamma=1 delta=0.01 metric=0.200229 rejected=25/75
+regression     fold=06 repeat=2 D=40 gamma=1 delta=0.01 metric=0.209220 rejected=25/75
+regression     fold=07 repeat=0 D=50 gamma=1 delta=0.01 metric=0.309847 rejected=25/75
+regression     fold=07 repeat=1 D=50 gamma=1 delta=0.01 metric=0.316174 rejected=25/75
+regression     fold=07 repeat=2 D=50 gamma=1 delta=0.01 metric=0.312941 rejected=25/75
+regression     fold=08 repeat=0 D=50 gamma=1 delta=0.01 metric=0.160609 rejected=25/75
+regression     fold=08 repeat=1 D=50 gamma=1 delta=0.01 metric=0.159310 rejected=25/75
+regression     fold=08 repeat=2 D=50 gamma=1 delta=0.01 metric=0.174223 rejected=25/75
+regression     fold=09 repeat=0 D=50 gamma=1 delta=0.01 metric=0.197080 rejected=25/75
+regression     fold=09 repeat=1 D=40 gamma=1 delta=0.01 metric=0.197492 rejected=25/75
+regression     fold=09 repeat=2 D=50 gamma=1 delta=0.01 metric=0.200083 rejected=25/75
+{
+  "dataset": "UCI Wine (178 rows)",
+  "grid": "full",
+  "grid_size": 75,
+  "outer_folds": 10,
+  "repeats_per_fold": 3,
+  "inner_folds": 5,
+  "split_seed": 2021,
+  "prediction_rows": 1068,
+  "results": {
+    "classification": {
+      "outer_fits": 30,
+      "accuracy": {
+        "mean": 0.9360566448801743,
+        "std": 0.050871656759165926
+      },
+      "inner_rejections": 750,
+      "outer_rejections": 0,
+      "min_eigenvalue": 0.009314447159226429,
+      "max_relative_residual": 5.275294806928484e-17
+    },
+    "regression": {
+      "outer_fits": 30,
+      "rmse_scaled": {
+        "mean": 0.18641991239186073,
+        "std": 0.047110901819705626
+      },
+      "rmse_original": {
+        "mean": 0.6883650752488217,
+        "std": 0.14611682767157663
+      },
+      "printed_eq4_scaled": {
+        "mean": 0.04418759987776823,
+        "std": 0.011097891443866135
+      },
+      "inner_rejections": 750,
+      "outer_rejections": 0,
+      "min_eigenvalue": 0.3847201645219202,
+      "max_relative_residual": 6.259873308419357e-17
+    }
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "seconds": 6.083445978999862
+}

@@ -1,0 +1,49 @@
+{
+  "dataset": "UCI Wine (178 rows)",
+  "grid": "full",
+  "grid_size": 75,
+  "outer_folds": 10,
+  "repeats_per_fold": 3,
+  "inner_folds": 5,
+  "split_seed": 2021,
+  "prediction_rows": 1068,
+  "results": {
+    "classification": {
+      "outer_fits": 30,
+      "accuracy": {
+        "mean": 0.9360566448801743,
+        "std": 0.050871656759165926
+      },
+      "inner_rejections": 750,
+      "outer_rejections": 0,
+      "min_eigenvalue": 0.009314447159226429,
+      "max_relative_residual": 5.275294806928484e-17
+    },
+    "regression": {
+      "outer_fits": 30,
+      "rmse_scaled": {
+        "mean": 0.18641991239186073,
+        "std": 0.047110901819705626
+      },
+      "rmse_original": {
+        "mean": 0.6883650752488217,
+        "std": 0.14611682767157663
+      },
+      "printed_eq4_scaled": {
+        "mean": 0.04418759987776823,
+        "std": 0.011097891443866135
+      },
+      "inner_rejections": 750,
+      "outer_rejections": 0,
+      "min_eigenvalue": 0.3847201645219202,
+      "max_relative_residual": 6.259873308419357e-17
+    }
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "seconds": 6.083445978999862
+}
